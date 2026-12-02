@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Histórico acadêmico</title>
+    <link rel="stylesheet" href="../css/global.css" />
+    <link rel="stylesheet" href="../css/academic-record.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div data-include="../components/sidebar.html"></div>
+
+    <main class="main-content">
+      <div data-include="../components/header.html"></div>
+
+      <section class="page-content academic-history">
+        <section class="history-summary">
+          <div class="summary-card progress-card">
+            <strong>Progresso</strong>
+            <div class="progress-circle" style="--progress: 20%">
+              <span>20%</span>
+            </div>
+          </div>
+
+          <div class="summary-card">
+            <strong>Créditos cursados</strong>
+            <span class="summary-value">36</span>
+          </div>
+
+          <div class="summary-card">
+            <strong>Créditos sendo cursados</strong>
+            <span class="summary-value">8</span>
+          </div>
+
+          <div class="summary-card">
+            <strong>Créditos pendentes</strong>
+            <span class="summary-value">136</span>
+          </div>
+
+          <div class="summary-card">
+            <strong>Coeficiente de rendimento</strong>
+            <span class="summary-value">80.1</span>
+          </div>
+        </section>
+
+        <section class="history-content">
+          <div class="history-legend">
+            <div><span class="legend-color completed"></span>Concluído</div>
+            <div>
+              <span class="legend-color in-progress"></span>Em andamento
+            </div>
+            <div><span class="legend-color pending"></span>Pendente</div>
+          </div>
+
+          <div class="period-list">
+            <article class="period-card">
+              <header class="period-header">
+                <div>
+                  <h2>1º período</h2>
+                  <span>2024 • 18 créditos</span>
+                </div>
+                <strong>78.9 pts</strong>
+              </header>
+
+              <div class="period-disciplines">
+                <article class="history-discipline completed">
+                  <strong>INF 100</strong>
+                  <span>Introdução à computação</span>
+                  <div><small>4 créditos</small><small>80 pts</small></div>
+                </article>
+
+                <article class="history-discipline completed">
+                  <strong>MAT 140</strong>
+                  <span>Cálculo I</span>
+                  <div><small>6 créditos</small><small>72 pts</small></div>
+                </article>
+
+                <article class="history-discipline completed">
+                  <strong>INF 110</strong>
+                  <span>Programação I</span>
+                  <div><small>4 créditos</small><small>85 pts</small></div>
+                </article>
+
+                <article class="history-discipline completed">
+                  <strong>QUI 100</strong>
+                  <span>Química Geral</span>
+                  <div><small>4 créditos</small><small>78 pts</small></div>
+                </article>
+              </div>
+            </article>
+
+            <article class="period-card">
+              <header class="period-header">
+                <div>
+                  <h2>2º período</h2>
+                  <span>2024 • 18 créditos</span>
+                </div>
+                <strong>81.2 pts</strong>
+              </header>
+
+              <div class="period-disciplines">
+                <article class="history-discipline completed">
+                  <strong>INF 112</strong>
+                  <span>Programação II</span>
+                  <div><small>4 créditos</small><small>88 pts</small></div>
+                </article>
+
+                <article class="history-discipline completed">
+                  <strong>MAT 141</strong>
+                  <span>Cálculo II</span>
+                  <div><small>6 créditos</small><small>75 pts</small></div>
+                </article>
+
+                <article class="history-discipline completed">
+                  <strong>MAT 135</strong>
+                  <span>Geometria Analítica</span>
+                  <div><small>4 créditos</small><small>82 pts</small></div>
+                </article>
+
+                <article class="history-discipline completed">
+                  <strong>INF 213</strong>
+                  <span>Estruturas de Dados</span>
+                  <div><small>4 créditos</small><small>80 pts</small></div>
+                </article>
+              </div>
+            </article>
+
+            <article class="period-card">
+              <header class="period-header">
+                <div>
+                  <h2>3º período</h2>
+                  <span>2025 • 18 créditos</span>
+                </div>
+                <strong>—</strong>
+              </header>
+
+              <div class="period-disciplines">
+                <article class="history-discipline in-progress">
+                  <strong>INF 220</strong>
+                  <span>Engenharia de Software I</span>
+                  <div><small>4 créditos</small><small>— pts</small></div>
+                </article>
+
+                <article class="history-discipline in-progress">
+                  <strong>EST 105</strong>
+                  <span>Estatística I</span>
+                  <div><small>4 créditos</small><small>— pts</small></div>
+                </article>
+
+                <article class="history-discipline pending">
+                  <strong>INF 250</strong>
+                  <span>Banco de Dados</span>
+                  <div><small>4 créditos</small><small>— pts</small></div>
+                </article>
+
+                <article class="history-discipline pending">
+                  <strong>INF 330</strong>
+                  <span>Redes de Computadores</span>
+                  <div><small>6 créditos</small><small>— pts</small></div>
+                </article>
+              </div>
+            </article>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Entrar | MAXIMUS UFV</title>
+    <link rel="stylesheet" href="../css/global.css" />
+    <link rel="stylesheet" href="../css/login.css" />
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+</head>
+<body>
+    <main class="login-page">
+        <form class="login-card" id="loginForm" novalidate>
+            <div class="brand">
+                <span class="brand-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </span>
+                <span class="brand-text">
+                    <strong>MAXIMUS</strong>
+                    <small>UFV</small>
+                </span>
+            </div>
+
+            <h1>Entrar</h1>
+            <p>Use seu e-mail ou número de matrícula.</p>
+
+            <label for="login">E-mail ou matrícula</label>
+            <input id="login" name="login" type="text" autocomplete="username" required />
+
+            <label for="password">Senha</label>
+            <input id="password" name="password" type="password" autocomplete="current-password" required />
+
+            <div class="login-error" id="loginError" role="alert"></div>
+
+            <button type="submit">Entrar</button>
+        </form>
+    </main>
+
+    <script src="../js/api.js"></script>
+    <script>
+        const form = document.getElementById("loginForm");
+        const errorBox = document.getElementById("loginError");
+
+        form.addEventListener("submit", async event => {
+            event.preventDefault();
+            errorBox.textContent = "";
+
+            const login = form.login.value.trim();
+            const password = form.password.value;
+
+            if (!login || !password) {
+                errorBox.textContent = "Preencha e-mail/matrícula e senha.";
+                return;
+            }
+
+            const button = form.querySelector("button");
+            button.disabled = true;
+
+            try {
+                await api("/api/login", {
+                    method: "POST",
+                    body: { login, password },
+                    redirectOn401: false
+                });
+                window.location.href = "/pages/schedule.html";
+            } catch (error) {
+                errorBox.textContent = error.message;
+            } finally {
+                button.disabled = false;
+            }
+        });
+    </script>
+</body>
+</html>
